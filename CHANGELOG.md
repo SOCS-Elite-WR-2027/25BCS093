@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [cdd1a0c] - 2026-12-22 14:16:54 IST
+
+- **Progression**: `0bc95d4` --> `cdd1a0c`
+- **Old Commit Hash**: `0bc95d4`
+- **New Commit Hash**: `cdd1a0c`
+- **Timestamp (IST)**: `2026-12-22 14:16:54 IST`
+- **Commit Message**: `chore(baseline): import Common-Template into 25BCS093`
+
+### Progression Summary
+Repointed the repository remote `origin` from `Common-Template.git` to `https://github.com/SOCS-Elite-WR-2027/25BCS093.git`.
+Merged the remote `25BCS093` initial commit (`53c2b89`) into `main` using `--allow-unrelated-histories` with no nested `.git` directory.
+Resolved the `README.md` merge conflict by keeping `25BCS093`'s original heading and student attribution.
+All existing template folders (`Source-Code/`, `apk/`, `assets/`, `setup/`) and `opencode.json` remain at the repository root as the baseline.
+
+### Keylogger Report
+No `.log` files exist in `setup/keylogger/Windows/logs/` yet (only `.gitkeep` is present).
+Because no keylogger session log was recorded for this baseline import, there is no keystroke activity to compare against the commit.
+No logs were fabricated or inferred; run `setup/keylogger/Windows/check.ps1` once the C++ build tools are available to verify logging.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
