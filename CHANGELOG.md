@@ -4,6 +4,25 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [305aca3] - 2026-12-23 09:22:52 IST
+
+- **Progression**: `abc417a` --> `305aca3`
+- **Old Commit Hash**: `abc417a`
+- **New Commit Hash**: `305aca3`
+- **Timestamp (IST)**: $ts
+- **Commit Message**: `feat(core): add app constants theme routes and data models`
+
+### Progression Summary
+Added core app constants, Material 3 light/dark theme setup, and named route constants for all VirtualLab Jr screens.
+Introduced data models for experiments, notebook entries, quiz questions/results, and persisted progress state.
+These files establish the typed foundation for offline storage and feature screens; Flutter analyze/tests were not run (Flutter not installed).
+
+### Keylogger Report
+No .log files exist in setup/keylogger/Windows/logs/ (only .gitkeep is present), so no keystroke session can be compared.
+This commit was an agent-authored code/model step; no keylogger evidence was available or fabricated.
+Run setup/keylogger/Windows/check.ps1 after building the keylogger to confirm logging before future commits.
+
+---
 ## [abc417a] - 2026-12-23 09:15:52 IST
 
 - **Progression**: `76e0fee` --> `abc417a`
@@ -125,6 +144,7 @@ Its newest log, 2026-12-10__22-20-26.log, records the VS Code edits and git add/
 No root-path keylog matched this commit; start the promoted keylogger/Windows copy to populate that folder.
 
 ---
+
 
 
 
