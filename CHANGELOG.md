@@ -4,6 +4,25 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [abc417a] - 2026-12-23 09:15:52 IST
+
+- **Progression**: `76e0fee` --> `abc417a`
+- **Old Commit Hash**: `76e0fee`
+- **New Commit Hash**: `abc417a`
+- **Timestamp (IST)**: $ts
+- **Commit Message**: `feat(app): add VirtualLab Jr entrypoint and root app shell`
+
+### Progression Summary
+Added lib/main.dart to bootstrap storage/app state and lib/app.dart to configure MaterialApp routes for all planned VirtualLab Jr screens.
+This creates the app entrypoint and root shell wiring (theme/routes/provider) as the base for feature implementation.
+Flutter was not installed on this machine, so analyze/test/run verification was not executed for this commit.
+
+### Keylogger Report
+No .log files exist in setup/keylogger/Windows/logs/ (only .gitkeep is present), so no keystroke session can be compared.
+This commit was an agent-authored source scaffold step; no keylogger evidence was available or fabricated.
+Run setup/keylogger/Windows/check.ps1 after building the keylogger to confirm logging before future commits.
+
+---
 ## [76e0fee] - 2026-12-23 07:25:10 IST
 
 - **Progression**: `45acce6` --> `76e0fee`
@@ -106,5 +125,6 @@ Its newest log, 2026-12-10__22-20-26.log, records the VS Code edits and git add/
 No root-path keylog matched this commit; start the promoted keylogger/Windows copy to populate that folder.
 
 ---
+
 
 
