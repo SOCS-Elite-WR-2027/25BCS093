@@ -4,6 +4,25 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [160d5ca] - 2026-12-23 09:33:35 IST
+
+- **Progression**: `777d749` --> `160d5ca`
+- **Old Commit Hash**: `777d749`
+- **New Commit Hash**: `160d5ca`
+- **Timestamp (IST)**: $ts
+- **Commit Message**: `feat(ui): add splash and dashboard navigation shell`
+
+### Progression Summary
+Added an animated splash screen and a Material 3 dashboard shell with bottom navigation for Home, Experiments, Notebook, and Progress.
+Dashboard shows welcome text, progress summary, available/completed counts, experiment cards, and quick actions to quiz/about.
+This is a UI shell increment; referenced module screens are not all implemented yet and Flutter verification was not run (Flutter not installed).
+
+### Keylogger Report
+No .log files exist in setup/keylogger/Windows/logs/ (only .gitkeep is present), so no keystroke session can be compared.
+This commit was an agent-authored UI implementation step; no keylogger evidence was available or fabricated.
+Run setup/keylogger/Windows/check.ps1 after building the keylogger to confirm logging before future commits.
+
+---
 ## [777d749] - 2026-12-23 09:30:31 IST
 
 - **Progression**: `305aca3` --> `777d749`
@@ -163,6 +182,7 @@ Its newest log, 2026-12-10__22-20-26.log, records the VS Code edits and git add/
 No root-path keylog matched this commit; start the promoted keylogger/Windows copy to populate that folder.
 
 ---
+
 
 
 
