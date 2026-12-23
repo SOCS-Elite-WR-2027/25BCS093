@@ -1,20 +1,21 @@
-# Source-Code/
+﻿# VirtualLab Jr.
 
-The Flutter application lives here. All `flutter` commands run from this folder.
+An interactive virtual science laboratory for school students.
 
-```powershell
-cd Source-Code
+## Run (after Flutter is installed)
+```bash
 flutter pub get
 flutter run -d chrome --web-port=8080
-flutter run            # Android device / emulator
+```
+
+## Test / Analyze
+```bash
+flutter analyze
+flutter test
+```
+
+## Build Android
+```bash
 flutter build apk --release
+flutter build appbundle --release
 ```
-
-## Starting a new project here
-
-If this folder is empty, scaffold the app in place:
-
-```powershell
-flutter create . --project-name <your_app> --org com.example --platforms=android,web
-```
-
